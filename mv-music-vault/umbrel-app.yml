@@ -2,6 +2,7 @@ manifestVersion: 1
 id: mv-music-vault
 name: Music Vault
 tagline: Digitales Notenarchiv für Musikvereine
+icon: https://raw.githubusercontent.com/johannes-neuhold/umbrel-store/main/mv-music-vault/icon.svg
 category: Files
 version: "0.1.0"
 port: 8080
