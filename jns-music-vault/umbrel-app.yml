@@ -2,7 +2,7 @@ manifestVersion: 1
 id: jns-music-vault
 name: Music Vault
 tagline: Digitales Notenarchiv für Musikvereine
-icon: https://raw.githubusercontent.com/johannes-neuhold/DEIN-STORE-REPO/main/jns-music-vault/icon.svg
+icon: https://raw.githubusercontent.com/johannes-neuhold/umbrel-store/main/jns-music-vault/icon.svg
 category: files
 version: "0.2.2"
 port: 3980
