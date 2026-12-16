@@ -8,7 +8,7 @@ services:
       PROXY_AUTH_ADD: "false" # die App hat ein eigenes Login
 
   web:
-    image: ghcr.io/johannes-neuhold/music-vault:0.1.0
+    image: ghcr.io/johannes-neuhold/music-vault:0.2.2
     restart: on-failure
     environment:
       ConnectionStrings__Default: Host=db;Database=musicvault;Username=musicvault;Password=${APP_SEED}
