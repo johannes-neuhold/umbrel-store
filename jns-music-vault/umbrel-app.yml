@@ -4,7 +4,7 @@ name: Music Vault
 tagline: Digitales Notenarchiv für Musikvereine
 icon: https://raw.githubusercontent.com/johannes-neuhold/umbrel-store/main/jns-music-vault/icon.svg
 category: files
-version: "0.2.3"
+version: "0.2.4"
 port: 3980
 description: >-
   Music Vault verwaltet das Notenarchiv eines Musikvereins: Stücke mit Komponist,
